@@ -1,0 +1,147 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Attempt 3 — root</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI, Roboto, "Helvetica Neue", Arial; padding:18px; background:#f7fafc; color:#111;}
+.container{max-width:1100px;margin:0 auto;background:white;padding:18px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.06);}
+h1{font-size:18px;margin:0 0 8px}
+.meta{font-size:13px;color:#555;margin-bottom:12px}
+pre{background:#0f1724;color:#e6eef8;padding:12px;border-radius:6px;overflow:auto;white-space:pre-wrap;word-break:break-all;}
+table{border-collapse:collapse;width:100%;margin-bottom:12px}
+th,td{border:1px solid #e6eef8;padding:6px 8px;text-align:left;font-size:13px}
+.badge{display:inline-block;padding:4px 8px;border-radius:999px;background:#eef2ff;color:#1e3a8a;font-weight:600;font-size:12px}
+.small{font-size:12px;color:#444}
+a.link{color:#2563eb}
+.section-title{font-weight:700;margin-top:14px;margin-bottom:6px}
+.footer{font-size:12px;color:#666;margin-top:16px;border-top:1px solid #eee;padding-top:12px}
+.req{background:#fff7ed;color:#3b2f0b;padding:10px;border-radius:6px;border:1px solid #f0d9b5;}
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Attempt 3 — <span class="badge">root</span></h1>
+  <div class="meta">
+    <span class="small">Credential: <strong>root</strong> / <strong>root</strong></span> |
+    <span class="small">Status: <strong>200 OK</strong></span> |
+    <span class="small">URL: <a class="link" href="http://192.168.139.29:8089/login.php" target="_blank">http://192.168.139.29:8089/login.php</a></span>
+  </div>
+
+  <div class="section-title">Rendered Request (what was sent)</div>
+  <pre class="req">POST /login.php HTTP/1.1
+Host: 192.168.139.29:8089
+Content-Length: 332
+Cache-Control: max-age=0
+Accept-Language: en-US,en;q=0.3
+Origin: http://192.168.217.29:8089
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundaryoXfvcAplanQgilIH
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Referer: http://192.168.217.29:8089/login.php
+Accept-Encoding: gzip, deflate, br
+Cookie: fpsess_fp-ee0234c=sc68vhupq61n10sb50na73u4ej
+Connection: keep-alive
+
+------WebKitFormBoundaryoXfvcAplanQgilIH
+Content-Disposition: form-data; name=&quot;user&quot;
+
+root
+------WebKitFormBoundaryoXfvcAplanQgilIH
+Content-Disposition: form-data; name=&quot;pass&quot;
+
+root
+------WebKitFormBoundaryoXfvcAplanQgilIH
+Content-Disposition: form-data; name=&quot;submit&quot;
+
+Login
+------WebKitFormBoundaryoXfvcAplanQgilIH--</pre>
+  <div class="small">Rendered request saved to: <a class="link" href="resp_0003_root.req" target="_blank">resp_0003_root.req</a></div>
+
+  <div class="section-title">Response headers</div>
+  <table>
+    <thead><tr><th>Header</th><th>Value</th></tr></thead>
+    <tbody>
+    
+      <tr><td>Date</td><td><pre style="background:transparent;padding:0;margin:0;border:none">Wed, 05 Nov 2025 15:27:27 GMT</pre></td></tr>
+    
+      <tr><td>Server</td><td><pre style="background:transparent;padding:0;margin:0;border:none">Apache/2.4.56 (Debian)</pre></td></tr>
+    
+      <tr><td>Expires</td><td><pre style="background:transparent;padding:0;margin:0;border:none">Thu, 19 Nov 1981 08:52:00 GMT</pre></td></tr>
+    
+      <tr><td>Cache-Control</td><td><pre style="background:transparent;padding:0;margin:0;border:none">no-store, no-cache, must-revalidate</pre></td></tr>
+    
+      <tr><td>Pragma</td><td><pre style="background:transparent;padding:0;margin:0;border:none">no-cache</pre></td></tr>
+    
+      <tr><td>X-Frame-Options</td><td><pre style="background:transparent;padding:0;margin:0;border:none">SAMEORIGIN</pre></td></tr>
+    
+      <tr><td>X-XSS-Protection</td><td><pre style="background:transparent;padding:0;margin:0;border:none">1; mode=block</pre></td></tr>
+    
+      <tr><td>X-Content-Type-Options</td><td><pre style="background:transparent;padding:0;margin:0;border:none">nosniff</pre></td></tr>
+    
+      <tr><td>Vary</td><td><pre style="background:transparent;padding:0;margin:0;border:none">Accept-Encoding</pre></td></tr>
+    
+      <tr><td>Content-Encoding</td><td><pre style="background:transparent;padding:0;margin:0;border:none">gzip</pre></td></tr>
+    
+      <tr><td>Content-Length</td><td><pre style="background:transparent;padding:0;margin:0;border:none">1811</pre></td></tr>
+    
+      <tr><td>Keep-Alive</td><td><pre style="background:transparent;padding:0;margin:0;border:none">timeout=5, max=100</pre></td></tr>
+    
+      <tr><td>Connection</td><td><pre style="background:transparent;padding:0;margin:0;border:none">Keep-Alive</pre></td></tr>
+    
+      <tr><td>Content-Type</td><td><pre style="background:transparent;padding:0;margin:0;border:none">text/html; charset=utf-8</pre></td></tr>
+    
+    </tbody>
+  </table>
+
+  <div class="section-title">Body (first 2000 chars)</div>
+  <pre>&lt;!DOCTYPE html&gt;
+&lt;html xmlns=&quot;http://www.w3.org/1999/xhtml&quot; lang=&quot;en-us&quot;&gt;
+&lt;head&gt;
+	&lt;title&gt;FlatPress &amp;laquo; Login&lt;/title&gt;
+	&lt;meta http-equiv=&quot;Content-Type&quot; content=&quot;text/html; charset=utf-8&quot; /&gt;
+	&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot; /&gt;
+	&lt;link href=&#x27;http://fonts.googleapis.com/css?family=Open+Sans:400italic,700italic,400,700&#x27; rel=&#x27;stylesheet&#x27; type=&#x27;text/css&#x27;/&gt;
+	
+		&lt;!-- start of jsUtils --&gt;
+		&lt;script type=&quot;text/javascript&quot; src=&quot;http://192.168.139.29:8089/fp-plugins/jquery/res/jquery/3.5.1/jquery-3.5.1.min.js&quot;&gt;&lt;/script&gt;
+		&lt;script type=&quot;text/javascript&quot; src=&quot;http://192.168.139.29:8089/fp-plugins/jquery/res/jqueryui/1.12.1/jquery-ui.min.js&quot;&gt;&lt;/script&gt;
+		&lt;!-- end of jsUtils --&gt;
+&lt;!-- FP STD HEADER --&gt;
+
+&lt;meta name=&quot;generator&quot; content=&quot;FlatPress fp-1.2.1&quot; /&gt;
+&lt;link rel=&quot;alternate&quot; type=&quot;application/rss+xml&quot; title=&quot;Get RSS 2.0 Feed&quot; href=&quot;http://192.168.139.29:8089/index.php/feed/rss2/&quot; /&gt;
+&lt;link rel=&quot;alternate&quot; type=&quot;application/atom+xml&quot; title=&quot;Get Atom 1.0 Feed&quot; href=&quot;http://192.168.139.29:8089/index.php/feed/atom/&quot; /&gt;
+&lt;!-- EOF FP STD HEADER --&gt;
+
+&lt;!-- FP STD STYLESHEET --&gt;
+&lt;link media=&quot;screen&quot; href=&quot;http://192.168.139.29:8089/fp-interface/themes/leggero/leggero-v2/res/style.css&quot; type=&quot;text/css&quot; rel=&quot;stylesheet&quot; /&gt;&lt;link media=&quot;print&quot; href=&quot;http://192.168.139.29:8089/fp-interface/themes/leggero/leggero-v2/res/print.css&quot; type=&quot;text/css&quot; rel=&quot;stylesheet&quot; /&gt;
+&lt;!-- FP STD STYLESHEET --&gt;
+
+		&lt;!-- start of lightbox --&gt;
+		&lt;link rel=&quot;stylesheet&quot; type=&quot;text/css&quot; href=&quot;http://192.168.139.29:8089/fp-plugins/lightbox2/res/slimbox2.css&quot; /&gt;
+		&lt;!-- end of lightbox --&gt;	&lt;!-- bbcode plugin --&gt;
+	&lt;link rel=&quot;stylesheet&quot; type=&quot;text/css&quot; href=&quot;http://192.168.139.29:8089/fp-plugins/bbcode/res/bbcode.css&quot; /&gt;
+	&lt;!-- end of bbcode plugin --&gt;
+
+&lt;!-- archives --&gt;
+&lt;link rel=&quot;archives&quot; title=&quot;June 2023&quot; href=&quot;http://192.168.139.29:8089/index.php/2023/06/&quot; /&gt;
+
+&lt;!-- end of archives --&gt;
+&lt;link rel=&quot;shortcut icon&quot; href=&quot;http://192.168.139.29:8089/fp-plugins/favicon/imgs/favicon.ico&quot; /&gt;
+&lt;/</pre>
+
+  
+
+  <div class="section-title">Raw response</div>
+  <div class="small">Full raw response body saved to: <a class="link" href="resp_0003_root.body" target="_blank">resp_0003_root.body</a></div>
+
+  <div class="footer">
+    Generated by brute_html_report_with_request.py
+  </div>
+</div>
+</body>
+</html>

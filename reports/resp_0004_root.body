@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-us">
+<head>
+	<title>FlatPress &laquo; Login</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<link href='http://fonts.googleapis.com/css?family=Open+Sans:400italic,700italic,400,700' rel='stylesheet' type='text/css'/>
+	
+		<!-- start of jsUtils -->
+		<script type="text/javascript" src="http://192.168.139.29:8089/fp-plugins/jquery/res/jquery/3.5.1/jquery-3.5.1.min.js"></script>
+		<script type="text/javascript" src="http://192.168.139.29:8089/fp-plugins/jquery/res/jqueryui/1.12.1/jquery-ui.min.js"></script>
+		<!-- end of jsUtils -->
+<!-- FP STD HEADER -->
+
+<meta name="generator" content="FlatPress fp-1.2.1" />
+<link rel="alternate" type="application/rss+xml" title="Get RSS 2.0 Feed" href="http://192.168.139.29:8089/index.php/feed/rss2/" />
+<link rel="alternate" type="application/atom+xml" title="Get Atom 1.0 Feed" href="http://192.168.139.29:8089/index.php/feed/atom/" />
+<!-- EOF FP STD HEADER -->
+
+<!-- FP STD STYLESHEET -->
+<link media="screen" href="http://192.168.139.29:8089/fp-interface/themes/leggero/leggero-v2/res/style.css" type="text/css" rel="stylesheet" /><link media="print" href="http://192.168.139.29:8089/fp-interface/themes/leggero/leggero-v2/res/print.css" type="text/css" rel="stylesheet" />
+<!-- FP STD STYLESHEET -->
+
+		<!-- start of lightbox -->
+		<link rel="stylesheet" type="text/css" href="http://192.168.139.29:8089/fp-plugins/lightbox2/res/slimbox2.css" />
+		<!-- end of lightbox -->	<!-- bbcode plugin -->
+	<link rel="stylesheet" type="text/css" href="http://192.168.139.29:8089/fp-plugins/bbcode/res/bbcode.css" />
+	<!-- end of bbcode plugin -->
+
+<!-- archives -->
+<link rel="archives" title="June 2023" href="http://192.168.139.29:8089/index.php/2023/06/" />
+
+<!-- end of archives -->
+<link rel="shortcut icon" href="http://192.168.139.29:8089/fp-plugins/favicon/imgs/favicon.ico" />
+</head>
+
+<body>
+	<div id="body-container">
+
+		<div id="head">
+			<h1><a href="http://192.168.139.29:8089/">FlatPress</a></h1>
+			<p class="subtitle">My FlatPress blog</p>
+		</div> <!-- end of #head -->
+	
+	<div id="outer-container">	
+			<div id="main">
+				
+
+			<div class="entry">
+				<h3 class="title">Login</h3>
+				<div class="body">
+				
+					 
+<div id="errorlist">
+				<ul class="msgs errors">
+						<li>
+							<a href="#match">Password incorrect.</a>
+						</li>
+					</ul>
+				
+				
+		
+		
+		</div>
+<form id="login" method="post" action="http://192.168.139.29:8089/login.php" enctype="multipart/form-data">
+	<fieldset><legend>Insert your user name and password</legend>
+	<p><label for="user">Username:</label><br />
+			<input type="text" name="user" id="user" value="root" /></p>
+		<p><label for="pass">Password:</label><br />
+			<input type="password" name="pass" id="pass" /></p>
+		</fieldset>
+	
+	<div class="buttonbar">
+	<input type="submit" name="submit" id="submit" value="Login" />
+		</div>
+	
+</form>
+				
+				</div>
+			</div>
+			
+			</div>
+			
+					
+		<div id="column">
+		
+			
+			<div id="widget-adminarea">
+			<h4>Admin</h4>
+			<ul><li><a href="http://192.168.139.29:8089/login.php">Login</a></li></ul>
+			</div>
+			
+			<div id="widget-bp-menu">
+			<h4>Menu</h4>
+			<ul>
+<li><a href="http://192.168.139.29:8089/?">Home</a>
+</li>
+<li><a href="http://192.168.139.29:8089/?paged=1">Blog</a>
+</li>
+<li><a href="http://192.168.139.29:8089/static.php?page=about">About</a>
+</li>
+<li><a href="http://192.168.139.29:8089/contact.php">Contact</a></li>
+</ul>
+
+			</div>
+			
+			<div id="widget-categories">
+			<h4>Categories</h4>
+			 
+<ul><li><a href="http://192.168.139.29:8089/">Unfiled</a></li></ul> 
+			</div>
+			
+			<div id="widget-archives">
+			<h4>Archives</h4>
+			<ul><li class="archive-year archive-y2023"> <a href="http://192.168.139.29:8089/index.php/2023/">2023</a><ul><li class="archive-month archive-m06"><a href="http://192.168.139.29:8089/index.php/2023/06/">June </a></li></ul></li></ul>
+			</div>
+			
+			<div id="widget-lastentries">
+			<h4>Last 1 entries</h4>
+			<ul><li><a href="http://192.168.139.29:8089/index.php/2023/06/17/welcome-to-flatpress/">Welcome to FlatPress!</a></li>
+</ul>
+			</div>
+			
+			<div id="widget-searchbox">
+			<h4>Search</h4>
+			<ul><li>
+		<form method="get" action="http://192.168.139.29:8089/search.php">
+		<input type="hidden" name="stype" value="full" /><p><input type="text" name="q" /></p><p><input name="search" type="submit" value="Search" /> </p>		
+		</form>
+		</li></ul>
+			</div>
+				
+		
+		
+		</div>
+			
+		</div>
+		
+		
+		<div id="footer">
+			
+		<!-- start of lightbox -->
+		<script type="text/javascript" src="http://192.168.139.29:8089/fp-plugins/lightbox2/res/slimbox2.js"></script>
+		<!-- end of lightbox -->
+			
+			<!--
+			
+				Even though your not required to do this, we'd appreciate
+				a lot if you didn't remove the notice above.
+				
+				This way we'll get a better ranking on search engines
+				and you'll spread the FlatPress word all around the world :)
+				
+				If you really want to remove it, you may want to
+				consider doing at least a small donation.  
+			
+			-->
+			
+			<p>
+			This blog is proudly powered by <a href="https://www.flatpress.org/">FlatPress</a>.
+			</p>
+		</div> <!-- end of #footer -->
+
+	</div>
+</body>
+</html>
+
